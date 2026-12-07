@@ -14,15 +14,15 @@
 
 <img src="https://readme-engine-sigma.vercel.app/card/languages" alt="Power-Ups - Live Language Track" width="100%" />
 
-<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Telemetry &amp; Coding Rhythm</h2>
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Telemetry</h2>
 
 <img src="https://readme-engine-sigma.vercel.app/card/rhythm" alt="Live Telemetry & Coding Rhythm" width="100%" />
 
-<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Live Contribution Graph</h2>
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Contribution Graph</h2>
 
 <img src="https://readme-engine-sigma.vercel.app/card/contributions" alt="Live GitHub Contribution Graph" width="100%" />
 
-<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Live Recent Commits</h2>
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Recent Commits</h2>
 
 <img src="https://readme-engine-sigma.vercel.app/card/commits" alt="Live Recent Commits Terminal" width="100%" />
 
