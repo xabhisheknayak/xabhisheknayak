@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local reference captures & prompt notes
+*.pdf
+agent.md
+
+# OS / editor artifacts
+.DS_Store
+*.swp

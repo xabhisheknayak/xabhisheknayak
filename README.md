@@ -1,21 +1,74 @@
-<img width="400" height="225" alt="92e60f0b442860324b155fe025b2d1eb (1)" src="https://github.com/user-attachments/assets/d68d2b18-8d1f-4309-a4a8-51cf8d37785a" /><br>
-#  About Me:
-  **Yo! Abhishek here!!!**<br>
-  **JUST LOCK IN GUYS** <br> **Learning is the hobby**⚡<br>
+<a href="https://github.com/xabhisheknayak">
+  <img src="https://readme-engine-sigma.vercel.app/card/header" alt="Abhishek nayak - Profile Overview" width="100%" />
+</a>
 
-###
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> System Profile</h2>
 
+<img src="https://readme-engine-sigma.vercel.app/card/neofetch" alt="Linux Fastfetch System Profile" width="100%" />
 
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Tech Stack</h2>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chaipiyobiscuit_khao_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lnkdn-abhisheknayak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:egaming748@gmail.com) 
+<img src="https://readme-engine-sigma.vercel.app/card/tech-stack" alt="Tech Stack" width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=xabhisheknayak&theme=gruvbox&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=xabhisheknayak&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Power-Ups · Live Language Track</h2>
 
+<img src="https://readme-engine-sigma.vercel.app/card/languages" alt="Power-Ups - Live Language Track" width="100%" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Telemetry &amp; Coding Rhythm</h2>
+
+<img src="https://readme-engine-sigma.vercel.app/card/rhythm" alt="Live Telemetry & Coding Rhythm" width="100%" />
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Live Contribution Graph</h2>
+
+<img src="https://readme-engine-sigma.vercel.app/card/contributions" alt="Live GitHub Contribution Graph" width="100%" />
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Live Recent Commits</h2>
+
+<img src="https://readme-engine-sigma.vercel.app/card/commits" alt="Live Recent Commits Terminal" width="100%" />
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Featured Projects</h2>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="6">
+  <tr>
+    <td width="50%" align="left">
+      <a href="https://github.com/xabhisheknayak/qwerty">
+        <img src="https://readme-engine-sigma.vercel.app/card/project-qwerty" alt="qwerty project card" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="left">
+      <a href="https://github.com/xabhisheknayak/FigCons">
+        <img src="https://readme-engine-sigma.vercel.app/card/project-figcons" alt="FigCons project card" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left">
+      <a href="https://github.com/xabhisheknayak/NextCollege">
+        <img src="https://readme-engine-sigma.vercel.app/card/project-nextcollege" alt="NextCollege project card" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="left">
+      <a href="https://github.com/xabhisheknayak/cpuram-extentsion-fedora">
+        <img src="https://readme-engine-sigma.vercel.app/card/project-cpuram" alt="cpuram-extentsion-fedora project card" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Project Build Timeline</h2>
+
+<img src="https://readme-engine-sigma.vercel.app/card/timeline" alt="Project Progression Timeline" width="100%" />
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Play the Next Move</h2>
+
+<p align="center">
+  <img src="https://readme-engine-sigma.vercel.app/card/chess-board" alt="Animated Chess Board" width="440" />
+</p>
+
+<h2><img src="https://readme-engine-sigma.vercel.app/card/term-arrow" alt=">" width="20" height="16" align="absmiddle" /> Connect</h2>
+
+<img src="https://readme-engine-sigma.vercel.app/card/footer" alt="Keep the story moving" width="100%" />
+
+<p align="left">
+  <a href="https://github.com/xabhisheknayak">GitHub (@xabhisheknayak)</a> · <a href="https://x.com/Xtweet_Abhishek">X (@Xtweet_Abhishek)</a>
+</p>
